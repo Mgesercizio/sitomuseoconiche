@@ -1,0 +1,81 @@
+
+<!DOCTYPE html> 
+<html> 
+    <head> 
+
+<meta name="viewport" content="width:device-width, initial-scale:1.0">
+     <style> 
+/* Stile dell'immagine */ 
+.foto { 
+width: 220px; /* larghezza */ 
+position: relative; /* permette di spostarla */ 
+animation: muovi 7s infinite alternate ease-in-out; /* animazione */ 
+} 
+ 
+/* Definisce il movimento */ 
+@keyframes muovi { 
+from { 
+left: 0; /* posizione iniziale */ 
+} 
+to { 
+left: 1675px; /* posizione finale */ 
+} 
+} 
+.contenitore{ 
+    display:flex; 
+    gap:10px; 
+} 
+ .giuseppa{
+   width:800px;
+border-radius:5%;
+
+}
+body {
+  background-image: url('sfondomassimo1.jpeg');
+  background-repeat: no-repeat;
+  background-size:cover;
+}
+</style>    
+    </head> 
+<body> 
+<div class="contenitore"> 
+     <div class="giuseppa" ><button onclick="document.getElementById('bgmusic').play()">
+Avvia musica
+</button>
+
+<audio id="bgmusic" loop>
+<source src="musica.mp3" type="audio/mpeg">
+</audio></div>
+    <div class="giuseppa"> <h1 style="text-align:center; background-color:white; opacity: 0.75;border-radius:5%"> ELLISSE</h1>
+    </div> 
+    <div class="giuseppa"></div> 
+</div> 
+
+    <img class="foto" src="ellisse1massimo.jpeg" alt="Foto Ellisse" style="opacity: 0.75"> 
+<br>
+<br>
+<div class="contenitore"> 
+     <div class="giuseppa" style="background-color:white; opacity: 0.75; margin-left:100px"><p><b>Le coniche, tra cui l’ellisse, furono studiate dagli antichi greci. 
+Euclide ne accennò nei suoi lavori, ma fu Apollonio a fornire la descrizione completa nel suo celebre Coniche, definendo l’ellisse come l’intersezione di un cono con un piano inclinato che non taglia la base del cono.</p>
+<p>Con Cartesio, l’ellisse venne espressa tramite equazioni cartesiane, aprendo la strada alla rappresentazione analitica delle curve.
+Altri matematici come Johannes Kepler, Isaac Newton e Leonhard Euler approfondirono le proprietà dell’ellisse, soprattutto in relazione alle orbite planetarie e alle leggi della gravitazione universale.</p>
+<p>L’ellisse è usata per creare cupole e archi armoniosi, poiché distribuisce le forze in modo uniforme. Per esempio la Cupola di San Pietro di Michelangelo. Oppure veniva usata per migliorare l'acustica nei teatri antichi.</p></b>
+    </div>
+    <div class="giuseppa"><p style="background-color:white; opacity: 0.75; text-align:center; margin-top:250px">Clicca la porta per approfondire gli esperimenti di Keplero</p>
+    </div> 
+    <div class="giuseppa" style="background-color:white; opacity: 0.75; margin-right:100px"> <b>
+        <p>L’ellisse è fondamentale per calcolare la posizione di un segnale: la distanza costante dalla sorgente definisce curve ellittiche che aiutano a triangolare la posizione.</p>
+<p>Alcuni orologi solari tracciano curve ellittiche in base all’inclinazione dell’asse terrestre.</p>
+<p>Molte strutture biologiche (cellule, organi, orbite oculari) hanno forma ellittica, utile per modelli di crescita e simulazioni mediche.</p>
+<p>Keplero scoprì che i pianeti si muovono attorno al Sole seguendo orbite ellittiche, con il Sole in uno dei fuochi. Questa intuizione rivoluzionò la cosmologia e divenne la Prima Legge di Keplero.
+Le orbite ellittiche descrivono anche il moto di satelliti artificiali e di corpi celesti legati gravitazionalmente, come comete e lune.</p></b>    </div> 
+</div> 
+<br>
+<marquee direction="left" style="background-color:white; opacity: 0.75;"><p><b><a href="circonferenza.html" target="_blank">LO SAPEVI CHE....la circonferenza è un tipo speciale di ellisse.</b><sub>clicca qui</sub></a></p></marquee> 
+ 
+<a href="Stanza_scienza.html" target="_blank">
+<img src="massimoporta.jpeg" alt="porta" style="margin-left:805px; margin-top:3px">
+</a>
+
+</body> 
+</html>
